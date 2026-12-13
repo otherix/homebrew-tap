@@ -5,21 +5,21 @@
 class Otherix < Formula
   desc "Otherix operator CLI."
   homepage "https://github.com/otherix/otherix"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix_0.4.0_darwin_amd64.tar.gz"
-      sha256 "f054111d9ceb08bbf3206b49c51e4239e6a7c64af5cf870110f88b2710e8d8db"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix_0.5.0_darwin_amd64.tar.gz"
+      sha256 "fe0f1f90cab9472472c1b853de16b8d2b13b2d9dd499aae5823a71b2ecf6911e"
 
       define_method(:install) do
         bin.install "otherix"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix_0.4.0_darwin_arm64.tar.gz"
-      sha256 "049e3b0caeaac35f39b97ac2252b7a0ef1ff7a23d17cf3127de294b40088cb8c"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix_0.5.0_darwin_arm64.tar.gz"
+      sha256 "dabbf2deb875a7d7cd7e309bc1b1cf2e8888b4c27096d4c81b4e63ed78ce1957"
 
       define_method(:install) do
         bin.install "otherix"
@@ -29,15 +29,15 @@ class Otherix < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix_0.4.0_linux_amd64.tar.gz"
-      sha256 "565ff95aaafb86ec900e06f871518f69063513974f74863334932fab09e29704"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix_0.5.0_linux_amd64.tar.gz"
+      sha256 "219727083a988f477ca4b3dc7888e365f1e4b207d0ea2cc895e698a968e847ef"
       define_method(:install) do
         bin.install "otherix"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix_0.4.0_linux_arm64.tar.gz"
-      sha256 "0db05e35a48a4ecb4f4515183820f8d1e7b44b7ce7ce7369e30a2f7f5ba66d95"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix_0.5.0_linux_arm64.tar.gz"
+      sha256 "b0c06ae8e0b051a4df75553368bcf367e942d5387f11979d4057af30985b8368"
       define_method(:install) do
         bin.install "otherix"
       end
