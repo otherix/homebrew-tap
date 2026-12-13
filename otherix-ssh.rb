@@ -5,21 +5,21 @@
 class OtherixSsh < Formula
   desc "Otherix external SSH connector for granted VMs."
   homepage "https://github.com/otherix/otherix"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix-ssh_0.4.0_darwin_amd64.tar.gz"
-      sha256 "caa4c1780d77135c88fff423588306dca24c57831cfe364c293ead2ce8cf5c98"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix-ssh_0.5.0_darwin_amd64.tar.gz"
+      sha256 "1a60780d34636195cc95ca92cfce2948c93e756271f468e967a1ab723b442b23"
 
       define_method(:install) do
         bin.install "otherix-ssh"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix-ssh_0.4.0_darwin_arm64.tar.gz"
-      sha256 "a36de6e777b64083669a020dfa00e0280cac4e7c95b895d043967e848cacffd3"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix-ssh_0.5.0_darwin_arm64.tar.gz"
+      sha256 "93ab7a0ef766997109d5fd8d4e831dc374f55576d8c67a535c8ba2176463fdc5"
 
       define_method(:install) do
         bin.install "otherix-ssh"
@@ -29,15 +29,15 @@ class OtherixSsh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix-ssh_0.4.0_linux_amd64.tar.gz"
-      sha256 "a8c1fc4c1cbe666f29ae97b80feb39186fffb4ae0b4ffb43d60fcf3aa32f3caf"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix-ssh_0.5.0_linux_amd64.tar.gz"
+      sha256 "58d69b9f7087987a0c43c14f0b0511fcd9034847353f5707368233f13504b88a"
       define_method(:install) do
         bin.install "otherix-ssh"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/otherix/otherix/releases/download/v0.4.0/otherix-ssh_0.4.0_linux_arm64.tar.gz"
-      sha256 "d43788244d8340ccdaeeda70ca27253c0d64f1990d4918c6deaa1599ff95012e"
+      url "https://github.com/otherix/otherix/releases/download/v0.5.0/otherix-ssh_0.5.0_linux_arm64.tar.gz"
+      sha256 "96f5a54f9036fa1a75fbe8394a6b073451f97ad37a91cb1b8a3f65a7b267077e"
       define_method(:install) do
         bin.install "otherix-ssh"
       end
